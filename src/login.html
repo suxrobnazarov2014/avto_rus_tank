@@ -6,18 +6,32 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Login Page</title>
 </head>
-<body>
-    <div class="login-page">
-        <h1>Получить предложение</h1>
-        <p>Пожалуйста, укажите свои данные. <br>Наш менеджер свяжется с вами в течение 15 минут.</p>
-        <form class="input">
-            <label for="sign">Модель</label>
-            <input type="text" name="sign">
-            <br>
-            <label for="phone">Телефон</label>
-            <input type="number" placeholder="+7(_)_-_-_">
-            <button><a href="./index.html" class="bg-[#F7934C] hover:bg-[#f58738] text-black font-medium px-8 py-4 rounded-md border-2 border-[#8B5CF6] flex items-center gap-3 transition ">Получить предложение</a></button>
-        </form>
+<body class="bg-black">
+    <div class="bg-[#11181C] p-6 rounded-xl max-w-md w-full ml-[535px] mt-[155px]">
+
+    <h2 class="text-white text-2xl font-bold text-center mb-3">
+        Получить предложение
+    </h2>
+
+    <p class="text-gray-300 text-center text-sm mb-6">
+        Пожалуйста, укажите свои данные
+    </p>
+
+    <label for="model" class="text-white">Модель</label>
+    <input type="text" placeholder="" class="w-full mb-4 p-3 rounded-lg bg-transparent border border-gray-500 text-white outline-none">
+
+    <label for="phone" class="text-white">Телефон</label>
+    <input class="w-full mb-4 p-3 rounded-lg bg-transparent border border-gray-500 text-white outline-none" type="number" placeholder="+7(_)_-_-_">
+
+    <button
+        class="w-full bg-orange-400 hover:bg-orange-500 text-black font-semibold py-3 rounded-lg flex items-center justify-center gap-2">
+        <a href="./index.html">Получить предложениеs</a>
+        <span>→</span>
+    </button>
+
+    <input type="checkbox" class="mt-[23px]">
+    <h4 class="text-white ml-[25px] position: relative; mt-[-24px]">Согласен на обработку персональных данных.</h4>
+
     </div>
 </body>
 </html>
